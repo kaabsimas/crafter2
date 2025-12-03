@@ -1,0 +1,16 @@
+site_name: Crafter
+repo_url: https://github.com/kaabsimas/crafter
+repo_name: kaabsimas/crafter
+edit_uri: tree/master/docs
+
+theme: 
+  name: material
+  language: pt-BR
+  logo: assets/crafter.png
+  favicon: assets/crafter.png
+
+markdown_extensions:
+  - attr_list
+
+extra_css:
+  - assets/stylesheets/extra.css
